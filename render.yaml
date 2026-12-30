@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wing-puan-baansai
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST_KEY
+        generateValue: true
